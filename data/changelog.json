@@ -1,6 +1,356 @@
 {
-  "lastUpdated": "2026-11-16T15:10:07+00:00",
+  "lastUpdated": "2026-11-23T17:38:36+00:00",
   "entries": [
+    {
+      "id": "579952",
+      "date": "2026-11-20",
+      "title": "Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027",
+      "summary": "Support for Azure Functions OpenAI extension will end on April 20, 2027. Please migrate to OpenAI, Microsoft Foundry, or Azure AI Search SDKs directly, depending on your scenario, by that date. Until you migrate to the appropriate scenario SDK, .NET app",
+      "link": "https://azure.microsoft.com/updates?id=579952",
+      "services": [
+        "functions"
+      ],
+      "status": "retirement",
+      "source": "azure-updates"
+    },
+    {
+      "id": "581277",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Azure API Management Application",
+      "summary": "The Applications feature in Azure API Management is now available in public preview to all customers, with no sign-up or registration required.Applications provide a streamlined way to organize APIs around consuming applications and manage application-lev",
+      "link": "https://azure.microsoft.com/updates?id=581277",
+      "services": [
+        "apim"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580589",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: New integration, hybrid deployment, and observability capabilities in Azure Logic Apps",
+      "summary": "Azure Logic Apps introduces new and enhanced capabilities to help organizations connect enterprise systems, modernize legacy integrations, and run business-critical workflows across cloud, on-premises, and hybrid environments. These updates include expand",
+      "link": "https://azure.microsoft.com/updates?id=580589",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580559",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Enhanced developer experience in Azure Logic Apps Automation",
+      "summary": "Azure Logic Apps Automation introduces new developer experiences that make it faster and easier to build, manage, and scale business process automation. Enhancements include a refreshed workflow designer, reusable templates, faster environment and applica",
+      "link": "https://azure.microsoft.com/updates?id=580559",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580554",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Managed AI Models in Logic Apps Automation",
+      "summary": "Managed AI Models are now available in public preview in Azure Logic Apps Automation, enabling developers to bring AI capabilities into workflows and agents without provisioning, deploying, or managing model infrastructure.Building AI-powered automation o",
+      "link": "https://azure.microsoft.com/updates?id=580554",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580549",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Virtual network integration in Logic Apps Automation",
+      "summary": "Virtual network (VNet) integration is now available in public preview in Azure Logic Apps Automation, enabling organizations to securely connect workflows and agents to resources within their Azure virtual networks.As organizations automate business proce",
+      "link": "https://azure.microsoft.com/updates?id=580549",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580544",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: New built-in Azure automation connectors in Logic Apps Automation",
+      "summary": "New built-in connectors for Azure automation are now available in public preview in Azure Logic Apps Automation, enabling developers to automate workflows across GitHub, Azure DevOps, and Azure management services.Automating development and cloud operatio",
+      "link": "https://azure.microsoft.com/updates?id=580544",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580539",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Decision actions in Azure Logic Apps Automation",
+      "summary": "Decision actions are now available in public preview in Azure Logic Apps Automation, enabling developers to automate business decisions using AI without deploying or managing models.Many business processes require judgment calls, such as classifying custo",
+      "link": "https://azure.microsoft.com/updates?id=580539",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580080",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Azure AI Gateway",
+      "summary": "Azure AI Gateway, previously available as the AI Gateway tier of API Management, is now generally available as a fully managed Azure service for connecting users, applications, and agents to AI models and MCP tools across providers.Platform teams can cent",
+      "link": "https://azure.microsoft.com/updates?id=580080",
+      "services": [
+        "apim"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580055",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Microsoft Agent 365 integration with Azure API Management and Azure AI Gateway",
+      "summary": "The integration between Microsoft Agent 365 and Azure API Management is now generally available, enabling organizations to centrally govern AI agents and MCP tools while enforcing security and access policies at runtime through Azure API Management and Az",
+      "link": "https://azure.microsoft.com/updates?id=580055",
+      "services": [
+        "apim"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580046",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Azure API Management Premium v2",
+      "summary": "Azure API Management Premium v2 is now available in 35 Azure regions, giving organizations greater flexibility to deploy and scale enterprise API workloads across more geographic locations. With this expanded regional availability, customers have more opt",
+      "link": "https://azure.microsoft.com/updates?id=580046",
+      "services": [
+        "apim"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580041",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Azure Connector Namespace",
+      "summary": "Azure Connector Namespace is now generally available, providing a fully managed integration service that enables developers to connect applications and AI agents to hundreds of Microsoft, SaaS, and enterprise systems using prebuilt, reusable connectors. D",
+      "link": "https://azure.microsoft.com/updates?id=580041",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "580036",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Unified Model API in Azure API Management",
+      "summary": "Azure API Management now offers the Unified Model API, a standardized way to connect applications to AI models from multiple providers without managing different API interfaces and integration requirements.Building applications with multiple AI models oft",
+      "link": "https://azure.microsoft.com/updates?id=580036",
+      "services": [
+        "apim"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "579440",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Managed Connectors in Azure Functions",
+      "summary": "Managed connectors in Azure Functions are now generally available, enabling developers to build event-driven applications that react to events and take actions across Microsoft 365, SaaS, and business systems using the familiar Azure Functions programming",
+      "link": "https://azure.microsoft.com/updates?id=579440",
+      "services": [
+        "logic-apps",
+        "functions"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "579435",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Bring-your-own image and Cosmos DB MCP server in Azure Connector Namespace hosted MCP​",
+      "summary": "Azure Connector Namespace’s hosted MCP server capability gives AI agents access to tools without requiring developers to build and operate a separate hosting stack. The platform provisions and manages the hosting infrastructure and provides Microsoft Entr",
+      "link": "https://azure.microsoft.com/updates?id=579435",
+      "services": [
+        "logic-apps"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578989",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Task Queues for Azure Functions durable task scheduler",
+      "summary": "Task Queues for Azure Functions durable task scheduler are now available in public preview. Workloads sharing a task hub can have different throughput requirements and downstream service limits. Create named queues within a task hub and configure a shared",
+      "link": "https://azure.microsoft.com/updates?id=578989",
+      "services": [
+        "functions"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578980",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Azure Functions Network Troubleshooter v2",
+      "summary": "Azure Functions Network Troubleshooter v2 is now in Public Preview. Network Troubleshooter v2 gives customers a top-down view of Function App dependencies across Storage, Service Bus, and Azure Files. For each supported dependency, customers can inspect c",
+      "link": "https://azure.microsoft.com/updates?id=578980",
+      "services": [
+        "functions",
+        "service-bus"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578975",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: OS-level dependency support via containers for Azure Functions Flex Consumption",
+      "summary": "OS-level dependency support via containers for Azure Functions Flex Consumption is now in preview. Previously, Flex Consumption apps ran in a Microsoft-managed worker environment that customers couldn’t extend with native executables, system libraries, or",
+      "link": "https://azure.microsoft.com/updates?id=578975",
+      "services": [
+        "functions"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578845",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Hosted Skill and Agent Bindings for Azure Functions",
+      "summary": "Hosted Skill and Agent bindings for Azure Functions are now available in public preview. Adding agents to an application often requires setup and lifecycle code before developers can focus on business logic. These bindings reduce that plumbing while keepi",
+      "link": "https://azure.microsoft.com/updates?id=578845",
+      "services": [
+        "functions"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578839",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Geo-redundancy on Azure App Service",
+      "summary": "Geo-redundancy in Azure App Service, now in public preview, helps customers build more resilient web applications across Azure regions without independently creating and managing an App Service deployment in each region. App Service creates and manages re",
+      "link": "https://azure.microsoft.com/updates?id=578839",
+      "services": [
+        "app-service"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578829",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Durable Task extension for Microsoft Agent Framework",
+      "summary": "The Durable Task extension for Microsoft Agent Framework is now generally available for C# and Python. Build agents, multi-agent orchestrations, and Microsoft Agent Framework workflows that can run reliably for minutes, days, or weeks. The extension persi",
+      "link": "https://azure.microsoft.com/updates?id=578829",
+      "services": [
+        "functions"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578824",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Private endpoints for Azure Functions durable task scheduler",
+      "summary": "Private endpoints for Azure Functions durable task scheduler are now generally available for both Dedicated and Consumption SKU schedulers. Customers can connect Azure Functions and other durable task SDK workloads to a scheduler through a private IP addr",
+      "link": "https://azure.microsoft.com/updates?id=578824",
+      "services": [
+        "functions"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578817",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Azure App Service Builder",
+      "summary": "Turning application code into a running cloud app often requires developers to configure build pipelines, deployment workflows, and hosting infrastructure. Azure App Service Builder simplifies that journey with a source-connected platform for building, de",
+      "link": "https://azure.microsoft.com/updates?id=578817",
+      "services": [
+        "app-service"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578812",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Golang support on Azure Functions Flex Consumption",
+      "summary": "First-class Go support on Azure Functions Flex Consumption is now generally available.The Go worker offers a code-first programming model with typed Go handlers, standard Go modules, and integration with Azure Functions Core Tools and Azure CLI. Developer",
+      "link": "https://azure.microsoft.com/updates?id=578812",
+      "services": [
+        "functions"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578807",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Azure Functions support for Node.js 26",
+      "summary": "Azure Functions support for Node.js 26 is now in public preview.Developers can evaluate their JavaScript and TypeScript function apps on the new runtime while continuing to use the Azure Functions programming model on Linux in the Flex Consumption, Elasti",
+      "link": "https://azure.microsoft.com/updates?id=578807",
+      "services": [
+        "functions"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578802",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Azure Functions support for Python 3.15",
+      "summary": "Azure Functions support for Python 3.15 is now in public preview.Developers can evaluate Python applications, dependencies, native extensions and deployment workflows using the existing v1 and v2 programming models.Dependency overlap between the Python wo",
+      "link": "https://azure.microsoft.com/updates?id=578802",
+      "services": [
+        "functions"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578768",
+      "date": "2026-11-17",
+      "title": "[Launched] Generally Available: Customer-managed keys for Azure Functions durable task scheduler",
+      "summary": "Customer-managed keys for Azure Functions Durable Task Scheduler are now generally available for Dedicated SKU schedulers.Organizations that need to manage their own encryption keys can now use customer-managed keys to protect their workflow data, support",
+      "link": "https://azure.microsoft.com/updates?id=578768",
+      "services": [
+        "functions"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578762",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Native disaster recovery for Azure Functions durable task scheduler",
+      "summary": "Disaster recovery for Azure Functions durable task scheduler is now available in public preview for the Dedicated SKU in supported Azure regions.Recover business-critical workflows from regional outages without rebuilding orchestration state, with a repea",
+      "link": "https://azure.microsoft.com/updates?id=578762",
+      "services": [
+        "functions"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "578748",
+      "date": "2026-11-17",
+      "title": "[In preview] Public Preview: Durable Task SDK for Go",
+      "summary": "The Durable Task SDK for Go is available in public preview. Developers can write orchestrations, activities, and durable entities in Go, with Durable Task Scheduler managing execution history and work dispatch. Customers can build workflows with retries,",
+      "link": "https://azure.microsoft.com/updates?id=578748",
+      "services": [
+        "functions"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
     {
       "id": "https://github.com/Azure-Samples/ai-hub-gateway-solution-accelerator/releases/tag/1.1.0",
       "date": "2026-11-11",
@@ -382,6 +732,18 @@
       "link": "https://azure.microsoft.com/updates?id=572219",
       "services": [
         "functions"
+      ],
+      "status": "ga",
+      "source": "azure-updates"
+    },
+    {
+      "id": "571821",
+      "date": "2026-09-18",
+      "title": "[Launched] Generally Available: Network egress controls for hosted agents in Microsoft Foundry",
+      "summary": "Network egress controls for hosted agents in Foundry Agent Service are now generally available.Create rules that allow or deny destinations, or rewrite destinations. Audit mode logs deny decisions without blocking them. Rewrite rules still take effect.Hea",
+      "link": "https://azure.microsoft.com/updates?id=571821",
+      "services": [
+        "ai-foundry"
       ],
       "status": "ga",
       "source": "azure-updates"
