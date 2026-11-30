@@ -1,6 +1,79 @@
 {
-  "lastUpdated": "2026-11-23T17:38:36+00:00",
+  "lastUpdated": "2026-11-30T18:41:09+00:00",
   "entries": [
+    {
+      "id": "568586",
+      "date": "2026-11-25",
+      "title": "Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027",
+      "summary": "Support for Java 8, 11 and 17 on Azure Functions is ending on September 1, 2027. Your apps that are hosted on Azure Functions will continue to run, but security updates will no longer be available, and we’ll no longer provide customer service for Java 8,",
+      "link": "https://azure.microsoft.com/updates?id=568586",
+      "services": [
+        "functions"
+      ],
+      "status": "retirement",
+      "source": "azure-updates"
+    },
+    {
+      "id": "581483",
+      "date": "2026-11-24",
+      "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
+      "summary": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent's instructions and function-calling tool descri",
+      "link": "https://azure.microsoft.com/updates?id=581483",
+      "services": [
+        "ai-foundry"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "581498",
+      "date": "2026-11-24",
+      "title": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
+      "summary": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en",
+      "link": "https://azure.microsoft.com/updates?id=581498",
+      "services": [
+        "apim",
+        "ai-foundry"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "581313",
+      "date": "2026-11-24",
+      "title": "[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent Service",
+      "summary": "Bring your existing Agent2Agent (A2A) agents to Agent Service without a protocol conversion layer.Previously, Agent Service converted incoming A2A requests to the Responses protocol. With A2A passthrough, Agent Service forwards native A2A requests directl",
+      "link": "https://azure.microsoft.com/updates?id=581313",
+      "services": [
+        "ai-foundry"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "581323",
+      "date": "2026-11-24",
+      "title": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
+      "summary": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to",
+      "link": "https://azure.microsoft.com/updates?id=581323",
+      "services": [
+        "event-grid"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
+    {
+      "id": "581328",
+      "date": "2026-11-24",
+      "title": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
+      "summary": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request",
+      "link": "https://azure.microsoft.com/updates?id=581328",
+      "services": [
+        "ai-foundry"
+      ],
+      "status": "preview",
+      "source": "azure-updates"
+    },
     {
       "id": "579952",
       "date": "2026-11-20",
@@ -12,6 +85,18 @@
       ],
       "status": "retirement",
       "source": "azure-updates"
+    },
+    {
+      "id": "https://learn.microsoft.com/azure/architecture/patterns/pipes-and-filters",
+      "date": "2026-11-17",
+      "title": "Updated architecture guidance: Pipes and Filters pattern",
+      "summary": "Break down a task that performs complex processing into a series of separate elements that can be reused or reordered.",
+      "link": "https://learn.microsoft.com/azure/architecture/patterns/pipes-and-filters",
+      "services": [
+        "architecture"
+      ],
+      "status": "",
+      "source": "architecture-center"
     },
     {
       "id": "581277",
